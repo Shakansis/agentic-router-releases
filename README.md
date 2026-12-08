@@ -10,8 +10,8 @@ Agentic Router runs local AI conversations and supervised workspace changes thro
 
 | Version | Platform | Package | Checksum |
 | --- | --- | --- | --- |
-| `v0.19.0_alpha` | Windows x64 | [Download ZIP](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.19.0_alpha/AgenticRouter-0.19.0_alpha-win-x64.zip) | [SHA-256](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.19.0_alpha/AgenticRouter-0.19.0_alpha-win-x64.zip.sha256) |
-| `v0.19.0_alpha` | Linux x64 | [Download tar.gz](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.19.0_alpha/AgenticRouter-0.19.0_alpha-linux-x64.tar.gz) | [SHA-256](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.19.0_alpha/AgenticRouter-0.19.0_alpha-linux-x64.tar.gz.sha256) |
+| `v0.20.0_alpha` | Windows x64 | [Download ZIP](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.20.0_alpha/AgenticRouter-0.20.0_alpha-win-x64.zip) | [SHA-256](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.20.0_alpha/AgenticRouter-0.20.0_alpha-win-x64.zip.sha256) |
+| `v0.20.0_alpha` | Linux x64 | [Download tar.gz](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.20.0_alpha/AgenticRouter-0.20.0_alpha-linux-x64.tar.gz) | [SHA-256](https://github.com/Shakansis/agentic-router-releases/releases/download/v0.20.0_alpha/AgenticRouter-0.20.0_alpha-linux-x64.tar.gz.sha256) |
 
 [View all versions and release notes](https://github.com/Shakansis/agentic-router-releases/releases).
 
@@ -22,7 +22,16 @@ Agentic Router runs local AI conversations and supervised workspace changes thro
   even if the answer finishes. Observed once; not reproduced in two subsequent
   checks. Frequency in normal use is unknown.
 
-## What's new in 0.19.0_alpha
+## What's new in 0.20.0_alpha
+
+- Recover Storytelling Editor drafts and review decisions in the same tab after a reload or Host restart. Review spelling and contextual repetition before applying changes.
+- Use installed Strata Terminal profiles for local Chat and Native Execute. A configured Seppia profile also supports external harnesses through the Host inference bridge.
+- See which rankings Auto Model × Harness used. Benchmark Lab keeps results for each repetition and shows recommendations.
+- See which requests have unavailable prices and the subtotal for requests with known prices.
+
+[Read the 0.20.0 alpha release notes](https://github.com/Shakansis/agentic-router-releases/releases/tag/v0.20.0_alpha).
+
+### Included from 0.19
 
 - Search with the Agent Browser panel closed. The specialist can read a source in the background, verify page text and show you the page. Hide keeps the page available.
 - Configure Host web search with a managed SearXNG instance or an existing loopback instance, and select its search engines.
@@ -79,8 +88,8 @@ These captures use deterministic test content; they illustrate the interface.
 3. Verify a Windows download in PowerShell:
 
    ```powershell
-   (Get-FileHash .\AgenticRouter-0.19.0_alpha-win-x64.zip -Algorithm SHA256).Hash.ToLowerInvariant()
-   Get-Content .\AgenticRouter-0.19.0_alpha-win-x64.zip.sha256
+   (Get-FileHash .\AgenticRouter-0.20.0_alpha-win-x64.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+   Get-Content .\AgenticRouter-0.20.0_alpha-win-x64.zip.sha256
    ```
 
    The two hashes must match.
@@ -88,7 +97,7 @@ These captures use deterministic test content; they illustrate the interface.
    Verify a Linux download with:
 
    ```bash
-   sha256sum -c AgenticRouter-0.19.0_alpha-linux-x64.tar.gz.sha256
+   sha256sum -c AgenticRouter-0.20.0_alpha-linux-x64.tar.gz.sha256
    ```
 
 4. Extract the archive to a writable folder. Do not run the application from inside the archive.
